@@ -1,0 +1,267 @@
+
+/* =========================
+   RESET
+========================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:black;
+  overflow-y:scroll;
+  scroll-snap-type:y mandatory;
+}
+
+/* =========================
+   TOP BAR
+========================= */
+
+.reels-top{
+  position:fixed;
+
+  top:0;
+  left:0;
+
+  width:100%;
+
+  display:flex;
+  align-items:center;
+  gap:20px;
+
+  padding:20px;
+
+  z-index:1000;
+
+  background:linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.7),
+    transparent
+  );
+}
+
+.reels-top a{
+  color:white;
+  font-size:25px;
+}
+
+.reels-top h1{
+  color:white;
+  font-size:28px;
+}
+
+/* =========================
+   REELS CONTAINER
+========================= */
+
+.reels-container{
+  width:100%;
+}
+
+/* =========================
+   REEL
+========================= */
+
+.reel{
+  position:relative;
+
+  width:100%;
+  height:100vh;
+
+  overflow:hidden;
+
+  scroll-snap-align:start;
+}
+
+/* =========================
+   VIDEO
+========================= */
+
+.reel video{
+  width:100%;
+  height:100%;
+
+  object-fit:cover;
+}
+
+/* =========================
+   OVERLAY
+========================= */
+
+.reel-overlay{
+  position:absolute;
+
+  bottom:100px;
+  left:20px;
+
+  color:white;
+
+  z-index:5;
+}
+
+.reel-user{
+  display:flex;
+  align-items:center;
+  gap:12px;
+
+  margin-bottom:12px;
+}
+
+.reel-user img{
+  width:50px;
+  height:50px;
+
+  border-radius:50%;
+
+  border:2px solid white;
+}
+
+.reel-user h3{
+  font-size:18px;
+}
+
+.follow-btn{
+  border:none;
+
+  background:#0095f6;
+
+  color:white;
+
+  padding:8px 14px;
+
+  border-radius:10px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.follow-btn:hover{
+  background:#1877f2;
+}
+
+.caption{
+  font-size:16px;
+  max-width:300px;
+  line-height:1.5;
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+
+.reel-actions{
+  position:absolute;
+
+  right:15px;
+  bottom:110px;
+
+  display:flex;
+  flex-direction:column;
+  gap:25px;
+
+  z-index:5;
+}
+
+.action{
+  text-align:center;
+  color:white;
+}
+
+.action i{
+  font-size:30px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.action i:hover{
+  transform:scale(1.1);
+}
+
+.action p{
+  margin-top:5px;
+  font-size:14px;
+}
+
+/* =========================
+   HEART EFFECT
+========================= */
+
+.video-heart{
+  position:absolute;
+
+  top:50%;
+  left:50%;
+
+  transform:
+  translate(-50%,-50%)
+  scale(0);
+
+  color:white;
+
+  font-size:100px;
+
+  opacity:0;
+
+  pointer-events:none;
+}
+
+.show-heart{
+  animation:heartPop 0.8s linear;
+}
+
+@keyframes heartPop{
+
+  0%{
+    transform:
+    translate(-50%,-50%)
+    scale(0);
+
+    opacity:0;
+  }
+
+  50%{
+    transform:
+    translate(-50%,-50%)
+    scale(1.3);
+
+    opacity:1;
+  }
+
+  100%{
+    transform:
+    translate(-50%,-50%)
+    scale(1);
+
+    opacity:0;
+  }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+  .reels-top h1{
+    font-size:22px;
+  }
+
+  .reel-user img{
+    width:45px;
+    height:45px;
+  }
+
+  .action i{
+    font-size:28px;
+  }
+
+  .caption{
+    font-size:14px;
+  }
+
+}

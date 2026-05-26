@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <zentro charset="UTF-8">
+
+  <zentro
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Zentro</title>
+
+  <!-- CSS -->
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+
+  <!-- FONT AWESOME -->
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  >
+
+</head>
+
+<body>
+
+  <!-- SIDEBAR -->
+
+  <div class="sidebar">
+
+    <h1>ZENTO</h1>
+
+    <h3 id="userName"></h3>
+
+    <button id="logoutBtn">
+      Logout
+    </button>
+
+    <a href="index.html">
+
+      <i class="fa-solid fa-house"></i>
+
+      Home
+
+    </a>
+
+    <a href="explore.html">
+
+      <i class="fa-solid fa-magnifying-glass"></i>
+
+      Explore
+
+    </a>
+
+    <a href="reels.html">
+
+      <i class="fa-solid fa-clapperboard"></i>
+
+      Reels
+
+    </a>
+
+  </div>
+
+  <!-- FEED -->
+
+  <div class="feed">
+
+    <!-- TOP BAR -->
+
+    <div class="top-bar">
+
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search users..."
+      >
+
+      <button id="themeBtn">
+
+        Light Mode
+
+      </button>
+
+    </div>
+
+    <!-- UPLOAD POST -->
+
+    <div class="upload-post">
+
+      <input
+        type="file"
+        id="postUpload"
+        accept="image/*"
+      >
+
+      <input
+        type="text"
+        id="captionInput"
+        placeholder="Write a caption..."
+      >
+
+      <button id="uploadBtn">
+
+        + Add Story & Post
+
+      </button>
+
+    </div>
+
+    <!-- STORIES -->
+
+    <div class="stories">
+
+      <div class="story">
+
+        <img
+          src="https://i.pravatar.cc/100?1"
+        >
+
+        <p>john</p>
+
+      </div>
+
+      <div class="story">
+
+        <img
+          src="https://i.pravatar.cc/100?2"
+        >
+
+        <p>alex</p>
+
+      </div>
+
+      <div class="story">
+
+        <img
+          src="https://i.pravatar.cc/100?3"
+        >
+
+        <p>mike</p>
+
+      </div>
+
+      <div class="story">
+
+        <img
+          src="https://i.pravatar.cc/100?4"
+        >
+
+        <p>emma</p>
+
+      </div>
+
+    </div>
+
+    <!-- POST 1 -->
+
+    <div class="post">
+
+      <div class="post-top">
+
+        <img
+          src="https://i.pravatar.cc/50"
+        >
+
+        <div class="post-user">
+
+          <h3>john_doe</h3>
+
+          <button class="follow-btn">
+
+            Follow
+
+          </button>
+
+        </div>
+
+      </div>
+
+      <img
+        class="post-image"
+        src="https://picsum.photos/500?1"
+      >
+
+      <!-- ICONS -->
+
+      <div class="icons">
+
+        <i class="fa-regular fa-heart like-btn"></i>
+
+        <i class="fa-regular fa-comment"></i>
+
+        <i class="fa-regular fa-paper-plane"></i>
+
+        <i class="fa-regular fa-bookmark save-btn"></i>
+
+        <i class="fa-solid fa-trash delete-btn"></i>
+
+      </div>
+
+      <p class="like-count">
+
+        0 likes
+
+      </p>
+
+      <p class="post-caption">
+
+        <b>john_doe</b>
+
+        Enjoying the vibes 🔥
+
+      </p>
+
+      <!-- COMMENTS -->
+
+      <div class="comments-section">
+
+        <div class="comments"></div>
+
+        <div class="comment-input-box">
+
+          <input
+            type="text"
+            class="comment-input"
+            placeholder="Add a comment..."
+          >
+
+          <button class="comment-btn">
+
+            Post
+
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- POST 2 -->
+
+    <div class="post">
+
+      <div class="post-top">
+
+        <img
+          src="https://i.pravatar.cc/50?5"
+        >
+
+        <div class="post-user">
+
+          <h3>alex</h3>
+
+          <button class="follow-btn">
+
+            Follow
+
+          </button>
+
+        </div>
+
+      </div>
+
+      <img
+        class="post-image"
+        src="https://picsum.photos/500?2"
+      >
+
+      <!-- ICONS -->
+
+      <div class="icons">
+
+        <i class="fa-regular fa-heart like-btn"></i>
+
+        <i class="fa-regular fa-comment"></i>
+
+        <i class="fa-regular fa-paper-plane"></i>
+
+        <i class="fa-regular fa-bookmark save-btn"></i>
+
+        <i class="fa-solid fa-trash delete-btn"></i>
+
+      </div>
+
+      <p class="like-count">
+
+        0 likes
+
+      </p>
+
+      <p class="post-caption">
+
+        <b>alex</b>
+
+        New post uploaded 🚀
+
+      </p>
+
+      <!-- COMMENTS -->
+
+      <div class="comments-section">
+
+        <div class="comments"></div>
+
+        <div class="comment-input-box">
+
+          <input
+            type="text"
+            class="comment-input"
+            placeholder="Add a comment..."
+          >
+
+          <button class="comment-btn">
+
+            Post
+
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- POST 3 -->
+
+    <div class="post">
+
+      <div class="post-top">
+
+        <img
+          src="https://i.pravatar.cc/50?8"
+        >
+
+        <div class="post-user">
+
+          <h3>emma</h3>
+
+          <button class="follow-btn">
+
+            Follow
+
+          </button>
+
+        </div>
+
+      </div>
+
+      <img
+        class="post-image"
+        src="https://picsum.photos/500?3"
+      >
+
+      <!-- ICONS -->
+
+      <div class="icons">
+
+        <i class="fa-regular fa-heart like-btn"></i>
+
+        <i class="fa-regular fa-comment"></i>
+
+        <i class="fa-regular fa-paper-plane"></i>
+
+        <i class="fa-regular fa-bookmark save-btn"></i>
+
+        <i class="fa-solid fa-trash delete-btn"></i>
+
+      </div>
+
+      <p class="like-count">
+
+        0 likes
+
+      </p>
+
+      <p class="post-caption">
+
+        <b>emma</b>
+
+        Sunset moments 🌇
+
+      </p>
+
+      <!-- COMMENTS -->
+
+      <div class="comments-section">
+
+        <div class="comments"></div>
+
+        <div class="comment-input-box">
+
+          <input
+            type="text"
+            class="comment-input"
+            placeholder="Add a comment..."
+          >
+
+          <button class="comment-btn">
+
+            Post
+
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- MOBILE NAVBAR -->
+
+  <div class="mobile-navbar">
+
+    <a href="index.html">
+
+      <i class="fa-solid fa-house"></i>
+
+    </a>
+
+    <a href="explore.html">
+
+      <i class="fa-solid fa-magnifying-glass"></i>
+
+    </a>
+
+    <a href="reels.html">
+
+      <i class="fa-solid fa-clapperboard"></i>
+
+    </a>
+
+    <a href="login.html">
+
+      <i class="fa-regular fa-user"></i>
+
+    </a>
+
+  </div>
+
+  <!-- JAVASCRIPT -->
+
+  <script
+    type="module"
+    src="firebase.js"
+  ></script>
+
+  <script
+    type="module"
+    src="auth.js"
+  ></script>
+
+  <script
+    type="module"
+    src="upload.js"
+  ></script>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,240 @@
+@font-face{
+
+  font-family:"ZentroFont";
+
+  src:url("./Akrobat.ttf");
+
+}
+/* =========================
+   RESET
+========================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:black;
+  color:white;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  min-height:100vh;
+
+  opacity:0;
+  transition:0.5s;
+}
+
+/* =========================
+   LOGIN CONTAINER
+========================= */
+
+.login-container{
+  width:100%;
+  max-width:380px;
+
+  background:#111;
+
+  border:1px solid #262626;
+
+  padding:40px 30px;
+
+  border-radius:20px;
+
+  text-align:center;
+
+  box-shadow:
+  0 0 20px rgba(0,0,0,0.5);
+}
+
+
+
+.logo{
+
+  font-family:"ZentroFont";
+
+  font-size:42px;
+
+  font-weight:bold;
+
+  letter-spacing:3px;
+
+  margin-bottom:35px;
+
+  text-transform:uppercase;
+
+  background:linear-gradient(
+    90deg,
+    #ff00cc,
+    #7a00ff,
+    #00c3ff,
+    #ff00cc
+  );
+
+  background-size:300%;
+
+  -webkit-background-clip:text;
+
+  -webkit-text-fill-color:
+  transparent;
+
+  animation:zentroMove 5s linear infinite;
+
+}
+@keyframes zentroMove{
+
+  0%{
+    background-position:0%;
+  }
+
+  100%{
+    background-position:300%;
+  }
+
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+#loginForm{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+/* =========================
+   INPUT
+========================= */
+
+#loginForm input{
+  width:100%;
+
+  padding:14px;
+
+  border:none;
+
+  outline:none;
+
+  border-radius:10px;
+
+  background:#1a1a1a;
+
+  color:white;
+
+  font-size:15px;
+}
+
+#loginForm input::placeholder{
+  color:#aaa;
+}
+
+/* =========================
+   PASSWORD BOX
+========================= */
+
+.password-box{
+  position:relative;
+}
+
+.password-box i{
+  position:absolute;
+
+  right:15px;
+  top:50%;
+
+  transform:translateY(-50%);
+
+  cursor:pointer;
+
+  color:#ccc;
+}
+
+/* =========================
+   LOGIN BUTTON
+========================= */
+
+#loginForm button{
+  padding:14px;
+
+  border:none;
+
+  border-radius:10px;
+
+  background:#0095f6;
+
+  color:white;
+
+  font-size:16px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+#loginForm button:hover{
+  background:#1877f2;
+}
+
+/* =========================
+   SIGNUP BUTTON
+========================= */
+
+#signupBtn{
+  width:100%;
+
+  padding:14px;
+
+  margin-top:15px;
+
+  border:none;
+
+  border-radius:10px;
+
+  background:#262626;
+
+  color:white;
+
+  font-size:16px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+#signupBtn:hover{
+  background:#333;
+}
+
+/* =========================
+   TEXT
+========================= */
+
+.login-text{
+  margin-top:20px;
+  color:#aaa;
+  font-size:14px;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:500px){
+
+  .login-container{
+    width:90%;
+    padding:30px 20px;
+  }
+
+  .login-container h1{
+    font-size:36px;
+  }
+
+}
